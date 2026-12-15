@@ -1,0 +1,7 @@
+<!doctype html><html><body style="margin:0;background:#000"><canvas id="c"></canvas><script>
+const c=document.getElementById('c');const gl=c.getContext('webgl2');
+const d=gl.getExtension('WEBGL_debug_renderer_info');
+window.filmInfo=()=>({r:gl.getParameter(d?d.UNMASKED_RENDERER_WEBGL:gl.RENDERER)});
+window.renderFrame=()=>c.toDataURL('image/jpeg').split(',')[1];
+window.filmReady=true;
+</script></body></html>

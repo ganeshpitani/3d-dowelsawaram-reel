@@ -1,0 +1,65 @@
+{
+ "local_asset_usage_audit": {
+  "pass": true,
+  "wav_sha256": "b8bc9528464ed55aa35d289f00879b1cbc6ada02a7d94d6c79c2d9bb3659e249",
+  "wav_unchanged": true,
+  "script_sha256": "d178ca6d520eecaa022670bd611cc5601c757f8097d5514708f35974e64bcbaa",
+  "script_unchanged": true,
+  "captions_rebuild_script_verbatim": true,
+  "words": 186,
+  "muxed_audio_lag_samples": 0,
+  "muxed_audio_corr": 0.99996,
+  "audio_len_src": 2110800,
+  "audio_len_mux": 2110800
+ },
+ "character_isolation_audit": {
+  "pass": true,
+  "cpp_meshes_used": [
+   "child",
+   "cotton",
+   "famine",
+   "famine_lo",
+   "farmer",
+   "horse",
+   "officer",
+   "woman",
+   "worker",
+   "worker_lo"
+  ],
+  "all_from": "D:\\downloads\\daily vedios\\december\\13-12-26\\dam reel\\dora_3d_reel\\assets",
+  "banned_2d_figure_code_found": [],
+  "note": "every on-screen figure is an Actor (THREE.SkinnedMesh) built from the C++ gen.exe .bin/.json exports; contact sheets reviewed"
+ },
+ "frame_accurate_av_sync": {
+  "pass": true,
+  "shots": 33,
+  "cue_events": 123,
+  "shot_cue_mismatch": [],
+  "event_mismatch": [],
+  "video_cut_not_on_predicted_frame": [],
+  "rule": "frame_index = round(onset_sec*30); every cut is the max frame-difference within +-2 frames in the decoded mp4"
+ },
+ "caption_lock_audit": {
+  "pass": true,
+  "words": 186,
+  "highlight_moved_on_exact_onset_frame": 186,
+  "state_mismatch": [],
+  "pixel_onset_mismatch": [],
+  "rule": "word appears + highlight moves to it on frame round(onset*30), not before; verified in the encoded mp4 against caption-free re-renders"
+ },
+ "playback_continuity_audit": {
+  "pass": true,
+  "frames_decoded": 2638,
+  "packets": 2638,
+  "expected": 2638,
+  "cfr": true,
+  "r_frame_rate": "30/1",
+  "video": "h264 yuv420p 1080x1920",
+  "audio": "aac 48000 190746",
+  "video_dur": 87.933333,
+  "audio_dur": 87.95,
+  "black_frames": [],
+  "frozen_frames": [],
+  "min_luma": 11.1
+ }
+}

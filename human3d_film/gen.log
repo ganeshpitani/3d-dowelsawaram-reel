@@ -1,0 +1,56 @@
+[cotton] grid 517x676x487 (h=0.0033) prims=104
+[cotton] vertices 285747
+[cotton] triangles 571516
+[cotton] done at 9.8s
+[woman] grid 426x606x405 (h=0.0029) prims=101
+[woman] vertices 319265
+[woman] triangles 638824
+[woman] done at 16.6s
+[farmer] grid 489x644x489 (h=0.0031) prims=105
+[farmer] vertices 256905
+[farmer] triangles 513852
+[farmer] done at 23.7s
+[officer] grid 517x676x491 (h=0.0032) prims=104
+[officer] vertices 285075
+[officer] triangles 570284
+[officer] done at 33.4s
+[child] grid 440x592x406 (h=0.0022) prims=97
+[child] vertices 243007
+[child] triangles 486048
+[child] done at 39.0s
+[worker] grid 440x584x414 (h=0.0030) prims=98
+[worker] vertices 225125
+[worker] triangles 450292
+[worker] done at 43.0s
+[famine] grid 473x621x473 (h=0.0030) prims=95
+[famine] vertices 212703
+[famine] triangles 425448
+[famine] done at 47.6s
+[farmer] grid 489x644x489 (h=0.0031) prims=105
+[farmer] vertices 256905
+[farmer] triangles 513852
+[farmer] done at 55.8s
+[woman] grid 426x606x405 (h=0.0029) prims=101
+[woman] vertices 319265
+[woman] triangles 638824
+[woman] done at 70.4s
+[worker_lo] grid 191x252x180 (h=0.0071) prims=98
+[worker_lo] vertices 40782
+[worker_lo] triangles 81604
+[worker_lo] done at 71.0s
+[famine_lo] grid 205x268x205 (h=0.0071) prims=95
+[famine_lo] vertices 38637
+[famine_lo] triangles 77304
+[famine_lo] done at 71.5s
+[farmer_lo] grid 212x278x212 (h=0.0072) prims=105
+[farmer_lo] vertices 46390
+[farmer_lo] triangles 92796
+[farmer_lo] done at 72.5s
+[woman_lo] grid 185x262x176 (h=0.0068) prims=101
+[woman_lo] vertices 58463
+[woman_lo] triangles 117112
+[woman_lo] done at 73.6s
+[horse] grid 267x388x509 (h=0.0055) prims=36
+[horse] vertices 266591
+[horse] triangles 533212
+clips written

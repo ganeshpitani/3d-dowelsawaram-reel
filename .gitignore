@@ -1,0 +1,53 @@
+# big media: kept locally, listed in MEDIA_REFERENCES.md
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.raw
+*.pdf
+# build / deps / caches
+node_modules/
+*.exe
+*.pdb
+*.obj
+*.ilk
+__pycache__/
+# render outputs, review frames, proofs
+renders/
+review/
+proofs/
+proofs*/
+clips/
+frames/
+_review*/
+# separate upstream repo (see MEDIA_REFERENCES.md)
+cpp-3d-styles/
+# secrets
+.env*
+settings.local.json
+# 3D models / textures / archives (big binary assets)
+*.bin
+*.glb
+*.gltf
+*.fbx
+*.blend
+*.tga
+*.exr
+*.hdr
+*.ktx2
+*.zip
+*.7z
+*.rar
+dl/
+# generated bundles / build output
+dist/
+bundle*/
+*.map
+# installed agent skill library (third-party, see MEDIA_REFERENCES.md)
+.agents/

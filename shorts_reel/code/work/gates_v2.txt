@@ -1,0 +1,5 @@
+warn   EDGE copy1             x  4  f2178-2184  banker face cut by the frame edge
+warn   EDGE garage1           x  3  f1294-1298  youngwoman face cut by the frame edge
+warn   EDGE self1             x 16  f958-988  kid face cut by the frame edge
+
+GATES: PASS  hard=0  waived=0  warnings=23

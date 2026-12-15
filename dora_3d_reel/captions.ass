@@ -1,0 +1,89 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI Black,64,&H00F4F8FA,&H00F4F8FA,&H0012100E,&HB40C0A08,-1,0,0,0,100,100,1,0,1,6,3,2,72,72,310,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.21,Cap,,0,0,0,,{\c&H4CD2FF&}Godavari {\c&HF4F8FA&}jillallo
+Dialogue: 0,0:00:01.21,0:00:02.14,Cap,,0,0,0,,{\c&HF4F8FA&}chala {\c&HF4F8FA&}intlo,
+Dialogue: 0,0:00:02.41,0:00:03.24,Cap,,0,0,0,,{\c&HF4F8FA&}oka {\c&H4CD2FF&}British {\c&HF4F8FA&}engineer
+Dialogue: 0,0:00:03.24,0:00:04.27,Cap,,0,0,0,,{\c&HF4F8FA&}photo {\c&HF4F8FA&}pooja {\c&HF4F8FA&}room {\c&HF4F8FA&}lo
+Dialogue: 0,0:00:04.27,0:00:04.83,Cap,,0,0,0,,{\c&HF4F8FA&}untundi.
+Dialogue: 0,0:00:05.07,0:00:05.93,Cap,,0,0,0,,{\c&HF4F8FA&}Devudi {\c&HF4F8FA&}pakkane.
+Dialogue: 0,0:00:06.43,0:00:07.06,Cap,,0,0,0,,{\c&HF4F8FA&}Enduku?
+Dialogue: 0,0:00:07.40,0:00:08.24,Cap,,0,0,0,,{\c&HF4F8FA&}Oka {\c&H4CD2FF&}Britisher {\c&HF4F8FA&}ki {\c&HF4F8FA&}intha
+Dialogue: 0,0:00:08.24,0:00:09.26,Cap,,0,0,0,,{\c&HF4F8FA&}gauravam {\c&HF4F8FA&}enti?
+Dialogue: 0,0:00:10.20,0:00:11.79,Cap,,0,0,0,,{\c&H4CD2FF&}1833 {\c&HF4F8FA&}lo {\c&H4CD2FF&}Andhra {\c&HF4F8FA&}coast
+Dialogue: 0,0:00:11.79,0:00:12.96,Cap,,0,0,0,,{\c&HF4F8FA&}lo {\c&HF4F8FA&}bhayankaramaina
+Dialogue: 0,0:00:12.96,0:00:13.80,Cap,,0,0,0,,{\c&H4CD2FF&}karuvu {\c&HF4F8FA&}vachindi.
+Dialogue: 0,0:00:14.14,0:00:15.10,Cap,,0,0,0,,{\c&H4CD2FF&}Dokkala {\c&H4CD2FF&}Karuvu.
+Dialogue: 0,0:00:15.59,0:00:16.12,Cap,,0,0,0,,{\c&HF4F8FA&}Lakshala {\c&HF4F8FA&}mandi
+Dialogue: 0,0:00:16.12,0:00:17.46,Cap,,0,0,0,,{\c&HF4F8FA&}aakalitho {\c&HF4F8FA&}chanipoyaru.
+Dialogue: 0,0:00:18.58,0:00:19.63,Cap,,0,0,0,,{\c&H4CD2FF&}Godavari {\c&HF4F8FA&}nindaga
+Dialogue: 0,0:00:19.63,0:00:20.59,Cap,,0,0,0,,{\c&HF4F8FA&}pravahisthundi
+Dialogue: 0,0:00:21.15,0:00:22.08,Cap,,0,0,0,,{\c&HF4F8FA&}kani {\c&HF4F8FA&}aa {\c&HF4F8FA&}neeru {\c&HF4F8FA&}antha
+Dialogue: 0,0:00:22.08,0:00:22.74,Cap,,0,0,0,,{\c&H4CD2FF&}samudram {\c&HF4F8FA&}loki
+Dialogue: 0,0:00:22.74,0:00:23.47,Cap,,0,0,0,,{\c&HF4F8FA&}vellipoyedi.
+Dialogue: 0,0:00:23.97,0:00:24.90,Cap,,0,0,0,,{\c&HF4F8FA&}Polalaki {\c&HF4F8FA&}okka {\c&HF4F8FA&}chukka
+Dialogue: 0,0:00:24.90,0:00:25.68,Cap,,0,0,0,,{\c&HF4F8FA&}kooda {\c&HF4F8FA&}raaledu.
+Dialogue: 0,0:00:26.55,0:00:27.28,Cap,,0,0,0,,{\c&HF4F8FA&}Appudu {\c&HF4F8FA&}vacharu {\c&H4CD2FF&}Sir
+Dialogue: 0,0:00:27.28,0:00:28.30,Cap,,0,0,0,,{\c&H4CD2FF&}Arthur {\c&H4CD2FF&}Cotton.
+Dialogue: 0,0:00:29.03,0:00:29.62,Cap,,0,0,0,,{\c&HF4F8FA&}Gurram {\c&HF4F8FA&}meeda {\c&HF4F8FA&}nadi
+Dialogue: 0,0:00:29.62,0:00:30.35,Cap,,0,0,0,,{\c&HF4F8FA&}ventane {\c&HF4F8FA&}tirigi,
+Dialogue: 0,0:00:30.35,0:00:31.46,Cap,,0,0,0,,{\c&H4CD2FF&}survey {\c&HF4F8FA&}chesaru.
+Dialogue: 0,0:00:31.87,0:00:32.36,Cap,,0,0,0,,{\c&HF4F8FA&}Kani {\c&HF4F8FA&}problem {\c&HF4F8FA&}enti
+Dialogue: 0,0:00:32.36,0:00:33.68,Cap,,0,0,0,,{\c&HF4F8FA&}ante, {\c&HF4F8FA&}nadi {\c&HF4F8FA&}adugu {\c&HF4F8FA&}antha
+Dialogue: 0,0:00:33.68,0:00:34.63,Cap,,0,0,0,,{\c&H4CD2FF&}isuka.
+Dialogue: 0,0:00:35.09,0:00:35.92,Cap,,0,0,0,,{\c&H4CD2FF&}Isuka {\c&HF4F8FA&}meeda {\c&H4CD2FF&}anicut
+Dialogue: 0,0:00:35.92,0:00:36.76,Cap,,0,0,0,,{\c&HF4F8FA&}ela {\c&HF4F8FA&}kadataru?
+Dialogue: 0,0:00:37.48,0:00:38.41,Cap,,0,0,0,,{\c&HF4F8FA&}Answer {\c&HF4F8FA&}Tamil {\c&HF4F8FA&}Nadu {\c&HF4F8FA&}lo
+Dialogue: 0,0:00:38.41,0:00:39.04,Cap,,0,0,0,,{\c&HF4F8FA&}dorikindi.
+Dialogue: 0,0:00:39.48,0:00:40.65,Cap,,0,0,0,,{\c&H4CD2FF&}Karikala {\c&H4CD2FF&}Chola {\c&HF4F8FA&}kattina
+Dialogue: 0,0:00:40.65,0:00:41.55,Cap,,0,0,0,,{\c&H4CD2FF&}2,000 {\c&HF4F8FA&}years {\c&HF4F8FA&}old
+Dialogue: 0,0:00:41.55,0:00:42.27,Cap,,0,0,0,,{\c&H4CD2FF&}Kallanai.
+Dialogue: 0,0:00:42.77,0:00:43.63,Cap,,0,0,0,,{\c&H4CD2FF&}Isuka {\c&HF4F8FA&}meeda {\c&HF4F8FA&}kuda {\c&HF4F8FA&}adi
+Dialogue: 0,0:00:43.63,0:00:45.02,Cap,,0,0,0,,{\c&HF4F8FA&}inka {\c&HF4F8FA&}nilabadi {\c&HF4F8FA&}undi.
+Dialogue: 0,0:00:45.80,0:00:46.88,Cap,,0,0,0,,{\c&HF4F8FA&}Ade {\c&HF4F8FA&}technique {\c&HF4F8FA&}tho,
+Dialogue: 0,0:00:46.95,0:00:48.24,Cap,,0,0,0,,{\c&H4CD2FF&}1847 {\c&HF4F8FA&}lo {\c&H4CD2FF&}Dowleswaram
+Dialogue: 0,0:00:48.24,0:00:49.07,Cap,,0,0,0,,{\c&HF4F8FA&}daggara {\c&HF4F8FA&}pani {\c&HF4F8FA&}start
+Dialogue: 0,0:00:49.07,0:00:49.79,Cap,,0,0,0,,{\c&HF4F8FA&}chesaru.
+Dialogue: 0,0:00:50.35,0:00:50.94,Cap,,0,0,0,,{\c&HF4F8FA&}Velalla {\c&HF4F8FA&}mandi
+Dialogue: 0,0:00:50.94,0:00:51.98,Cap,,0,0,0,,{\c&HF4F8FA&}kooleelu, {\c&HF4F8FA&}raallu,
+Dialogue: 0,0:00:51.98,0:00:52.79,Cap,,0,0,0,,{\c&HF4F8FA&}sunnam.
+Dialogue: 0,0:00:53.49,0:00:54.15,Cap,,0,0,0,,{\c&HF4F8FA&}Chala {\c&HF4F8FA&}mandi {\c&HF4F8FA&}officers
+Dialogue: 0,0:00:54.15,0:00:55.06,Cap,,0,0,0,,{\c&HF4F8FA&}"idi {\c&HF4F8FA&}dabbu {\c&H4CD2FF&}waste"
+Dialogue: 0,0:00:55.06,0:00:55.76,Cap,,0,0,0,,{\c&HF4F8FA&}annaru.
+Dialogue: 0,0:00:56.11,0:00:57.12,Cap,,0,0,0,,{\c&HF4F8FA&}Kani {\c&H4CD2FF&}Cotton {\c&HF4F8FA&}aagaledu.
+Dialogue: 0,0:00:57.83,0:00:59.58,Cap,,0,0,0,,{\c&H4CD2FF&}1852 {\c&HF4F8FA&}ki {\c&H4CD2FF&}anicut {\c&HF4F8FA&}ready.
+Dialogue: 0,0:01:00.25,0:01:01.63,Cap,,0,0,0,,{\c&H4CD2FF&}Godavari {\c&HF4F8FA&}neeru {\c&H4CD2FF&}canals
+Dialogue: 0,0:01:01.63,0:01:02.32,Cap,,0,0,0,,{\c&HF4F8FA&}lo, {\c&HF4F8FA&}polalloki
+Dialogue: 0,0:01:02.32,0:01:03.12,Cap,,0,0,0,,{\c&HF4F8FA&}parugettindi.
+Dialogue: 0,0:01:03.71,0:01:04.44,Cap,,0,0,0,,{\c&HF4F8FA&}Endipoyina {\c&HF4F8FA&}bhoomi
+Dialogue: 0,0:01:04.44,0:01:05.36,Cap,,0,0,0,,{\c&HF4F8FA&}antha {\c&H4CD2FF&}pachani {\c&HF4F8FA&}vari
+Dialogue: 0,0:01:05.36,0:01:06.47,Cap,,0,0,0,,{\c&HF4F8FA&}polaluga {\c&HF4F8FA&}maarindi.
+Dialogue: 0,0:01:06.90,0:01:08.18,Cap,,0,0,0,,{\c&HF4F8FA&}Ippudu {\c&HF4F8FA&}daadapu {\c&H4CD2FF&}10 {\c&H4CD2FF&}lakh
+Dialogue: 0,0:01:08.18,0:01:09.12,Cap,,0,0,0,,{\c&H4CD2FF&}ekaralu {\c&HF4F8FA&}ee {\c&HF4F8FA&}neetitho
+Dialogue: 0,0:01:09.12,0:01:09.90,Cap,,0,0,0,,{\c&HF4F8FA&}pandutunnayi.
+Dialogue: 0,0:01:10.61,0:01:11.90,Cap,,0,0,0,,{\c&HF4F8FA&}Anduke {\c&H4CD2FF&}Godavari {\c&HF4F8FA&}delta
+Dialogue: 0,0:01:11.90,0:01:12.72,Cap,,0,0,0,,{\c&HF4F8FA&}ni {\c&H4CD2FF&}"Rice {\c&H4CD2FF&}Bowl {\c&HF4F8FA&}of
+Dialogue: 0,0:01:12.72,0:01:13.95,Cap,,0,0,0,,{\c&H4CD2FF&}Andhra {\c&H4CD2FF&}Pradesh" {\c&HF4F8FA&}antaru.
+Dialogue: 0,0:01:14.76,0:01:15.47,Cap,,0,0,0,,{\c&H4CD2FF&}Dowleswaram {\c&H4CD2FF&}Cotton
+Dialogue: 0,0:01:15.47,0:01:15.83,Cap,,0,0,0,,{\c&H4CD2FF&}Museum {\c&HF4F8FA&}lo,
+Dialogue: 0,0:01:15.83,0:01:16.85,Cap,,0,0,0,,{\c&HF4F8FA&}aayana {\c&HF4F8FA&}vaadina {\c&HF4F8FA&}tools,
+Dialogue: 0,0:01:16.85,0:01:18.36,Cap,,0,0,0,,{\c&H4CD2FF&}anicut {\c&HF4F8FA&}model {\c&HF4F8FA&}ippatiki
+Dialogue: 0,0:01:18.36,0:01:19.15,Cap,,0,0,0,,{\c&HF4F8FA&}chudochu.
+Dialogue: 0,0:01:19.87,0:01:20.51,Cap,,0,0,0,,{\c&HF4F8FA&}Raithulu {\c&HF4F8FA&}aayanni
+Dialogue: 0,0:01:20.51,0:01:21.49,Cap,,0,0,0,,{\c&HF4F8FA&}ippatiki {\c&H4CD2FF&}"Cotton {\c&H4CD2FF&}Dora"
+Dialogue: 0,0:01:21.49,0:01:22.41,Cap,,0,0,0,,{\c&HF4F8FA&}ani {\c&HF4F8FA&}pilustharu.
+Dialogue: 0,0:01:23.06,0:01:23.96,Cap,,0,0,0,,{\c&HF4F8FA&}Next {\c&HF4F8FA&}time {\c&HF4F8FA&}meeru {\c&H4CD2FF&}annam
+Dialogue: 0,0:01:23.96,0:01:24.46,Cap,,0,0,0,,{\c&HF4F8FA&}tinetappudu
+Dialogue: 0,0:01:24.46,0:01:25.31,Cap,,0,0,0,,{\c&HF4F8FA&}gurthupettukondi
+Dialogue: 0,0:01:25.88,0:01:26.45,Cap,,0,0,0,,{\c&HF4F8FA&}aa {\c&H4CD2FF&}annam {\c&HF4F8FA&}lo {\c&HF4F8FA&}konchem
+Dialogue: 0,0:01:26.45,0:01:27.92,Cap,,0,0,0,,{\c&H4CD2FF&}Cotton {\c&H4CD2FF&}kastam {\c&HF4F8FA&}kuda {\c&HF4F8FA&}undi.

@@ -1,0 +1,115 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Segoe UI Black,86,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,-1,0,0,0,100,100,1,0,1,7,4,2,60,60,540,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.26,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}GODAVARI {\c&HFFFFFF&}JILLALLO
+Dialogue: 0,0:00:01.26,0:00:01.98,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}CHALA {\c&HFFFFFF&}INTLO
+Dialogue: 0,0:00:01.98,0:00:02.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}OKA {\c&H3FD2FF&}BRITISH
+Dialogue: 0,0:00:02.70,0:00:03.54,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ENGINEER {\c&HFFFFFF&}PHOTO
+Dialogue: 0,0:00:03.54,0:00:04.16,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}POOJA {\c&HFFFFFF&}ROOM {\c&HFFFFFF&}LO
+Dialogue: 0,0:00:04.16,0:00:04.88,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}UNTUNDI
+Dialogue: 0,0:00:05.08,0:00:05.97,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}DEVUDI {\c&HFFFFFF&}PAKKANE
+Dialogue: 0,0:00:06.24,0:00:07.25,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ENDUKU?
+Dialogue: 0,0:00:07.25,0:00:07.86,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}OKA {\c&H3FD2FF&}BRITISHER
+Dialogue: 0,0:00:07.86,0:00:08.60,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KI {\c&HFFFFFF&}INTHA {\c&HFFFFFF&}GAURAVAM
+Dialogue: 0,0:00:08.60,0:00:09.31,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ENTI?
+Dialogue: 0,0:00:10.21,0:00:11.61,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}1833 {\c&HFFFFFF&}LO {\c&HFFFFFF&}ANDHRA
+Dialogue: 0,0:00:11.61,0:00:11.99,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}COAST {\c&HFFFFFF&}LO
+Dialogue: 0,0:00:11.99,0:00:12.96,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}BHAYANKARAMAINA
+Dialogue: 0,0:00:12.96,0:00:13.90,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}KARUVU {\c&HFFFFFF&}VACHINDI
+Dialogue: 0,0:00:14.12,0:00:15.14,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}DOKKALA {\c&H3FD2FF&}KARUVU
+Dialogue: 0,0:00:15.25,0:00:16.08,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}LAKSHALA {\c&HFFFFFF&}MANDI
+Dialogue: 0,0:00:16.08,0:00:16.74,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}AAKALITHO
+Dialogue: 0,0:00:16.74,0:00:17.56,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}CHANIPOYARU
+Dialogue: 0,0:00:18.51,0:00:19.63,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}GODAVARI {\c&HFFFFFF&}NINDAGA
+Dialogue: 0,0:00:19.63,0:00:20.68,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}PRAVAHISTHUNDI
+Dialogue: 0,0:00:21.11,0:00:21.80,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KANI {\c&HFFFFFF&}AA {\c&HFFFFFF&}NEERU
+Dialogue: 0,0:00:21.80,0:00:22.50,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANTHA {\c&H3FD2FF&}SAMUDRAM
+Dialogue: 0,0:00:22.50,0:00:23.58,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}LOKI {\c&HFFFFFF&}VELLIPOYEDI
+Dialogue: 0,0:00:23.96,0:00:24.68,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}POLALAKI {\c&HFFFFFF&}OKKA
+Dialogue: 0,0:00:24.68,0:00:25.17,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}CHUKKA {\c&HFFFFFF&}KOODA
+Dialogue: 0,0:00:25.17,0:00:25.79,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}RAALEDU
+Dialogue: 0,0:00:26.01,0:00:27.00,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}APPUDU {\c&HFFFFFF&}VACHARU
+Dialogue: 0,0:00:27.00,0:00:27.68,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}SIR {\c&HFFFFFF&}ARTHUR
+Dialogue: 0,0:00:27.68,0:00:28.55,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}COTTON
+Dialogue: 0,0:00:28.55,0:00:29.43,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}GURRAM {\c&HFFFFFF&}MEEDA {\c&HFFFFFF&}NADI
+Dialogue: 0,0:00:29.43,0:00:30.30,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}VENTANE {\c&HFFFFFF&}TIRIGI
+Dialogue: 0,0:00:30.30,0:00:31.51,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}SURVEY {\c&HFFFFFF&}CHESARU
+Dialogue: 0,0:00:31.83,0:00:32.47,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KANI {\c&HFFFFFF&}PROBLEM {\c&HFFFFFF&}ENTI
+Dialogue: 0,0:00:32.47,0:00:32.69,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANTE
+Dialogue: 0,0:00:32.69,0:00:33.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}NADI {\c&HFFFFFF&}ADUGU {\c&HFFFFFF&}ANTHA
+Dialogue: 0,0:00:33.70,0:00:34.72,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}ISUKA
+Dialogue: 0,0:00:35.04,0:00:35.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}ISUKA {\c&HFFFFFF&}MEEDA
+Dialogue: 0,0:00:35.70,0:00:36.05,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}ANICUT {\c&HFFFFFF&}ELA
+Dialogue: 0,0:00:36.05,0:00:36.84,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KADATARU?
+Dialogue: 0,0:00:37.11,0:00:38.30,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANSWER {\c&HFFFFFF&}TAMIL {\c&HFFFFFF&}NADU
+Dialogue: 0,0:00:38.30,0:00:39.10,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}LO {\c&HFFFFFF&}DORIKINDI
+Dialogue: 0,0:00:39.23,0:00:39.94,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KARIKALA {\c&HFFFFFF&}CHOLA
+Dialogue: 0,0:00:39.94,0:00:41.05,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KATTINA {\c&H3FD2FF&}2,000
+Dialogue: 0,0:00:41.05,0:00:41.55,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}YEARS {\c&HFFFFFF&}OLD
+Dialogue: 0,0:00:41.55,0:00:42.34,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}KALLANAI
+Dialogue: 0,0:00:42.65,0:00:43.38,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}ISUKA {\c&HFFFFFF&}MEEDA {\c&HFFFFFF&}KUDA
+Dialogue: 0,0:00:43.38,0:00:44.51,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ADI {\c&HFFFFFF&}INKA {\c&HFFFFFF&}NILABADI
+Dialogue: 0,0:00:44.51,0:00:45.11,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}UNDI
+Dialogue: 0,0:00:45.32,0:00:46.64,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ADE {\c&HFFFFFF&}TECHNIQUE
+Dialogue: 0,0:00:46.64,0:00:46.90,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}THO
+Dialogue: 0,0:00:46.90,0:00:47.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}1847 {\c&HFFFFFF&}LO
+Dialogue: 0,0:00:47.70,0:00:48.23,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}DOWLESWARAM
+Dialogue: 0,0:00:48.23,0:00:48.90,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}DAGGARA {\c&HFFFFFF&}PANI
+Dialogue: 0,0:00:48.90,0:00:49.90,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}START {\c&HFFFFFF&}CHESARU
+Dialogue: 0,0:00:49.90,0:00:50.71,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}VELALLA {\c&HFFFFFF&}MANDI
+Dialogue: 0,0:00:50.71,0:00:51.20,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KOOLEELU
+Dialogue: 0,0:00:51.20,0:00:51.95,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}RAALLU
+Dialogue: 0,0:00:51.95,0:00:52.88,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}SUNNAM
+Dialogue: 0,0:00:53.05,0:00:53.61,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}CHALA {\c&HFFFFFF&}MANDI
+Dialogue: 0,0:00:53.61,0:00:54.30,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}OFFICERS {\c&HFFFFFF&}IDI
+Dialogue: 0,0:00:54.30,0:00:55.05,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}DABBU {\c&H3FD2FF&}WASTE
+Dialogue: 0,0:00:55.05,0:00:55.80,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANNARU
+Dialogue: 0,0:00:56.10,0:00:56.50,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KANI {\c&H3FD2FF&}COTTON
+Dialogue: 0,0:00:56.50,0:00:57.21,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}AAGALEDU
+Dialogue: 0,0:00:57.44,0:00:58.95,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}1852 {\c&HFFFFFF&}KI {\c&H3FD2FF&}ANICUT
+Dialogue: 0,0:00:58.95,0:00:59.62,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}READY
+Dialogue: 0,0:01:00.26,0:01:01.20,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}GODAVARI {\c&HFFFFFF&}NEERU
+Dialogue: 0,0:01:01.20,0:01:01.85,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}CANALS {\c&HFFFFFF&}LO
+Dialogue: 0,0:01:01.85,0:01:02.37,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}POLALLOKI
+Dialogue: 0,0:01:02.37,0:01:03.28,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}PARUGETTINDI
+Dialogue: 0,0:01:03.59,0:01:04.46,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ENDIPOYINA {\c&HFFFFFF&}BHOOMI
+Dialogue: 0,0:01:04.46,0:01:05.13,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANTHA {\c&H3FD2FF&}PACHANI
+Dialogue: 0,0:01:05.13,0:01:05.88,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}VARI {\c&HFFFFFF&}POLALUGA
+Dialogue: 0,0:01:05.88,0:01:06.51,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}MAARINDI
+Dialogue: 0,0:01:06.55,0:01:07.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}IPPUDU {\c&HFFFFFF&}DAADAPU
+Dialogue: 0,0:01:07.70,0:01:08.62,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}10 {\c&H3FD2FF&}LAKH {\c&HFFFFFF&}EKARALU
+Dialogue: 0,0:01:08.62,0:01:09.15,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}EE {\c&HFFFFFF&}NEETITHO
+Dialogue: 0,0:01:09.15,0:01:09.93,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}PANDUTUNNAYI
+Dialogue: 0,0:01:10.18,0:01:11.40,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANDUKE {\c&H3FD2FF&}GODAVARI
+Dialogue: 0,0:01:11.40,0:01:12.40,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}DELTA {\c&HFFFFFF&}NI {\c&H3FD2FF&}RICE
+Dialogue: 0,0:01:12.40,0:01:13.00,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}BOWL {\c&HFFFFFF&}OF {\c&HFFFFFF&}ANDHRA
+Dialogue: 0,0:01:13.00,0:01:13.30,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}PRADESH
+Dialogue: 0,0:01:13.30,0:01:14.00,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANTARU
+Dialogue: 0,0:01:14.34,0:01:14.93,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}DOWLESWARAM
+Dialogue: 0,0:01:14.93,0:01:15.52,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}COTTON {\c&H3FD2FF&}MUSEUM
+Dialogue: 0,0:01:15.52,0:01:15.66,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}LO
+Dialogue: 0,0:01:15.66,0:01:16.40,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}AAYANA {\c&HFFFFFF&}VAADINA
+Dialogue: 0,0:01:16.40,0:01:16.65,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}TOOLS
+Dialogue: 0,0:01:16.65,0:01:17.74,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}ANICUT {\c&HFFFFFF&}MODEL
+Dialogue: 0,0:01:17.74,0:01:18.43,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}IPPATIKI
+Dialogue: 0,0:01:18.43,0:01:19.19,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}CHUDOCHU
+Dialogue: 0,0:01:19.56,0:01:20.25,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}RAITHULU {\c&HFFFFFF&}AAYANNI
+Dialogue: 0,0:01:20.25,0:01:21.09,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}IPPATIKI {\c&H3FD2FF&}COTTON
+Dialogue: 0,0:01:21.09,0:01:21.39,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}DORA
+Dialogue: 0,0:01:21.39,0:01:22.52,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANI {\c&HFFFFFF&}PILUSTHARU
+Dialogue: 0,0:01:23.07,0:01:23.75,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}NEXT {\c&HFFFFFF&}TIME {\c&HFFFFFF&}MEERU
+Dialogue: 0,0:01:23.75,0:01:24.48,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}ANNAM {\c&HFFFFFF&}TINETAPPUDU
+Dialogue: 0,0:01:24.48,0:01:25.35,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}GURTHUPETTUKONDI
+Dialogue: 0,0:01:25.45,0:01:26.08,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}AA {\c&HFFFFFF&}ANNAM {\c&HFFFFFF&}LO
+Dialogue: 0,0:01:26.08,0:01:26.70,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&HFFFFFF&}KONCHEM {\c&H3FD2FF&}COTTON
+Dialogue: 0,0:01:26.70,0:01:28.00,Cap,,0,0,0,,{\fscx72\fscy72\t(0,110,\fscx106\fscy106)\t(110,190,\fscx100\fscy100)\fad(40,60)}{\c&H3FD2FF&}KASTAM {\c&HFFFFFF&}KUDA {\c&HFFFFFF&}UNDI

@@ -1,0 +1,290 @@
+[
+ {
+  "k": 0,
+  "line": 1,
+  "text": "Godavari jillallo chala intlo,",
+  "start": 0.0,
+  "end": 2.39,
+  "matched": "4/4",
+  "heard": "Godavari jillallo chala intlo,"
+ },
+ {
+  "k": 1,
+  "line": 1,
+  "text": "oka British engineer photo pooja room lo untundi.",
+  "start": 2.35,
+  "end": 4.63,
+  "matched": "8/8",
+  "heard": "oka British engineer photo pooja room lo untundi."
+ },
+ {
+  "k": 2,
+  "line": 1,
+  "text": "Devudi pakkane.",
+  "start": 5.08,
+  "end": 5.72,
+  "matched": "2/2",
+  "heard": "Devudu pakkane."
+ },
+ {
+  "k": 3,
+  "line": 2,
+  "text": "Enduku?",
+  "start": 6.44,
+  "end": 6.87,
+  "matched": "1/1",
+  "heard": "Enduku?"
+ },
+ {
+  "k": 4,
+  "line": 2,
+  "text": "Oka Britisher ki intha gauravam enti?",
+  "start": 7.35,
+  "end": 9.07,
+  "matched": "6/6",
+  "heard": "Oka Britisher ki intha gauravam enti?"
+ },
+ {
+  "k": 5,
+  "line": 3,
+  "text": "1833 lo Andhra coast lo bhayankaramaina karuvu vachindi.",
+  "start": 10.21,
+  "end": 13.65,
+  "matched": "8/8",
+  "heard": "1833 lo Andhra coast lo bhayankaramaina karuvu vachindi."
+ },
+ {
+  "k": 6,
+  "line": 3,
+  "text": "Dokkala Karuvu.",
+  "start": 14.15,
+  "end": 14.9,
+  "matched": "2/2",
+  "heard": "Dokkala Karuvu."
+ },
+ {
+  "k": 7,
+  "line": 3,
+  "text": "Lakshala mandi aakalitho chanipoyaru.",
+  "start": 15.6,
+  "end": 17.25,
+  "matched": "4/4",
+  "heard": "Lakshala mandi aakalitho chanipoyaru."
+ },
+ {
+  "k": 8,
+  "line": 4,
+  "text": "Godavari nindaga pravahisthundi...",
+  "start": 18.55,
+  "end": 20.39,
+  "matched": "3/3",
+  "heard": "Godavari nindaga pravahisthundi..."
+ },
+ {
+  "k": 9,
+  "line": 4,
+  "text": "kani aa neeru antha samudram loki vellipoyedi.",
+  "start": 21.16,
+  "end": 23.33,
+  "matched": "7/7",
+  "heard": "kani aa neeru antha samudram loki vellipoyedi."
+ },
+ {
+  "k": 10,
+  "line": 4,
+  "text": "Polalaki okka chukka kooda raaledu.",
+  "start": 23.98,
+  "end": 25.54,
+  "matched": "5/5",
+  "heard": "Polalaki okka chukka kooda raaledu."
+ },
+ {
+  "k": 11,
+  "line": 5,
+  "text": "Appudu vacharu Sir Arthur Cotton.",
+  "start": 26.42,
+  "end": 28.31,
+  "matched": "5/5",
+  "heard": "Appudu vacharu Sir Arthur Cotton."
+ },
+ {
+  "k": 12,
+  "line": 5,
+  "text": "Gurram meeda nadi ventane tirigi, survey chesaru.",
+  "start": 29.05,
+  "end": 31.26,
+  "matched": "7/7",
+  "heard": "Gurram meeda nadi ventane tirigi, survey chesaru."
+ },
+ {
+  "k": 13,
+  "line": 6,
+  "text": "Kani problem enti ante, nadi adugu antha isuka.",
+  "start": 31.92,
+  "end": 34.48,
+  "matched": "8/8",
+  "heard": "Kani problem enti ante, nadi adugu antha isuka."
+ },
+ {
+  "k": 14,
+  "line": 6,
+  "text": "Isuka meeda anicut ela kadataru?",
+  "start": 35.1,
+  "end": 36.56,
+  "matched": "5/5",
+  "heard": "Isuka meeda anicut ela kadataru?"
+ },
+ {
+  "k": 15,
+  "line": 7,
+  "text": "Answer Tamil Nadu lo dorikindi.",
+  "start": 37.49,
+  "end": 38.85,
+  "matched": "5/5",
+  "heard": "Answer Tamil Nadu lo dorikindi."
+ },
+ {
+  "k": 16,
+  "line": 7,
+  "text": "Karikala Chola kattina 2,000 years old Kallanai.",
+  "start": 39.49,
+  "end": 42.1,
+  "matched": "7/7",
+  "heard": "Karikala Chola kattina 2 ,000 years old Kallanai."
+ },
+ {
+  "k": 17,
+  "line": 7,
+  "text": "Isuka meeda kuda adi inka nilabadi undi.",
+  "start": 42.78,
+  "end": 44.86,
+  "matched": "7/7",
+  "heard": "Isuka meeda kuda adi inka nilabadi undi."
+ },
+ {
+  "k": 18,
+  "line": 8,
+  "text": "Ade technique tho,",
+  "start": 45.81,
+  "end": 46.67,
+  "matched": "3/3",
+  "heard": "Ade technique tho,"
+ },
+ {
+  "k": 19,
+  "line": 8,
+  "text": "1847 lo Dowleswaram daggara pani start chesaru.",
+  "start": 46.96,
+  "end": 49.65,
+  "matched": "7/7",
+  "heard": "1847 lo Dowleswaram daggara pani start chesaru."
+ },
+ {
+  "k": 20,
+  "line": 8,
+  "text": "Velalla mandi kooleelu, raallu, sunnam.",
+  "start": 50.37,
+  "end": 52.63,
+  "matched": "5/5",
+  "heard": "Velalla mandi kooleelu, raallu, sunnam."
+ },
+ {
+  "k": 21,
+  "line": 9,
+  "text": "Chala mandi officers \"idi dabbu waste\" annaru.",
+  "start": 53.45,
+  "end": 55.55,
+  "matched": "7/7",
+  "heard": "Chala mandi officers, iddi dabbu waste annaru."
+ },
+ {
+  "k": 22,
+  "line": 9,
+  "text": "Kani Cotton aagaledu.",
+  "start": 56.12,
+  "end": 56.92,
+  "matched": "3/3",
+  "heard": "Kani Cotton aagaledu."
+ },
+ {
+  "k": 23,
+  "line": 10,
+  "text": "1852 ki anicut ready.",
+  "start": 57.84,
+  "end": 59.37,
+  "matched": "4/4",
+  "heard": "1852 ki anicut ready."
+ },
+ {
+  "k": 24,
+  "line": 10,
+  "text": "Godavari neeru canals lo, polalloki parugettindi.",
+  "start": 60.26,
+  "end": 62.92,
+  "matched": "6/6",
+  "heard": "Godavari neeru canals lo, polalloki parugettindi."
+ },
+ {
+  "k": 25,
+  "line": 11,
+  "text": "Endipoyina bhoomi antha pachani vari polaluga maarindi.",
+  "start": 63.73,
+  "end": 66.27,
+  "matched": "7/7",
+  "heard": "Endipoyina bhoomi antha pachani vari polaluga maarindi."
+ },
+ {
+  "k": 26,
+  "line": 11,
+  "text": "Ippudu daadapu 10 lakh ekaralu ee neetitho pandutunnayi.",
+  "start": 66.91,
+  "end": 69.69,
+  "matched": "8/8",
+  "heard": "Ippudu daadapu 10 lakh ekaralu ee neetitho pandutunnayi."
+ },
+ {
+  "k": 27,
+  "line": 12,
+  "text": "Anduke Godavari delta ni \"Rice Bowl of Andhra Pradesh\" antaru.",
+  "start": 70.62,
+  "end": 73.76,
+  "matched": "10/10",
+  "heard": "Anduke Godavari delta ni Rice Bowl of Andhra Pradesh antaru."
+ },
+ {
+  "k": 28,
+  "line": 13,
+  "text": "Dowleswaram Cotton Museum lo, aayana vaadina tools, anicut model ippatiki chudochu.",
+  "start": 74.78,
+  "end": 78.95,
+  "matched": "11/11",
+  "heard": "Dowleswaram Cotton Museum lo, aayana vaadina tools, anicut model ippatiki chudochu."
+ },
+ {
+  "k": 29,
+  "line": 14,
+  "text": "Raithulu aayanni ippatiki \"Cotton Dora\" ani pilustharu.",
+  "start": 79.89,
+  "end": 82.27,
+  "matched": "7/7",
+  "heard": "Raithulu aayanni ippatiki Cotton Dora ani pilustharu."
+ },
+ {
+  "k": 30,
+  "line": 15,
+  "text": "Next time meeru annam tinetappudu gurthupettukondi...",
+  "start": 83.07,
+  "end": 85.1,
+  "matched": "6/6",
+  "heard": "Next time meeru annam tinetappudu gurthupettukondi..."
+ },
+ {
+  "k": 31,
+  "line": 15,
+  "text": "aa annam lo konchem Cotton kastam kuda undi.",
+  "start": 85.89,
+  "end": 87.85,
+  "matched": "8/8",
+  "heard": "aa annam lo konchem Cotton kastam kuda undi."
+ }
+]

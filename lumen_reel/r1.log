@@ -1,0 +1,36 @@
+[page] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[info] {"W":1080,"H":1920,"frames":2639,"shots":[["s01",0,71],["s02",71,152],["s03",152,221],["s04",221,306],["s05",306,390],["s06",390,468],["s07",468,557],["s08",557,635],["s09",635,719],["s10",719,793],["s11",793,872],["s12",872,958],["s13",958,1053],["s14",1053,1125],["s15",1125,1185],["s16",1185,1283],["s17",1283,1374],["s18",1374,1440],["s19",1440,1511],["s20",1511,1604],["s21",1604,1684],["s22",1684,1769],["s23",1769,1834],["s24",1834,1912],["s25",1912,2007],["s26",2007,2072],["s27",2072,2165],["s28",2165,2243],["s29",2243,2306],["s30",2306,2397],["s31",2397,2492],["s32",2492,2577],["s33",2577,2639]],"chunks":90}
+[page] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead.
+frame 0 [1/880] (0.22 fps)
+frame 30 [31/880] (1.83 fps)
+frame 60 [61/880] (2.20 fps)
+frame 90 [91/880] (1.57 fps)
+frame 120 [121/880] (1.55 fps)
+frame 150 [151/880] (1.37 fps)
+frame 180 [181/880] (1.21 fps)
+frame 210 [211/880] (1.16 fps)
+frame 240 [241/880] (1.09 fps)
+frame 270 [271/880] (1.08 fps)
+frame 300 [301/880] (1.10 fps)
+frame 330 [331/880] (1.15 fps)
+frame 360 [361/880] (1.19 fps)
+frame 390 [391/880] (1.18 fps)
+frame 420 [421/880] (1.21 fps)
+frame 450 [451/880] (1.23 fps)
+frame 480 [481/880] (1.21 fps)
+frame 510 [511/880] (1.20 fps)
+frame 540 [541/880] (1.15 fps)
+frame 570 [571/880] (1.15 fps)
+frame 600 [601/880] (1.15 fps)
+frame 630 [631/880] (1.17 fps)
+frame 660 [661/880] (1.17 fps)
+frame 690 [691/880] (1.16 fps)
+frame 720 [721/880] (1.12 fps)
+frame 750 [751/880] (1.14 fps)
+frame 780 [781/880] (1.15 fps)
+frame 810 [811/880] (1.16 fps)
+frame 840 [841/880] (1.17 fps)
+frame 870 [871/880] (1.18 fps)
+ERROR: The process with PID 8892 (child process of PID 21980) could not be terminated.
+Reason: There is no running instance of the task.
+done 880 frames in 766.2s

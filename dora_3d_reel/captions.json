@@ -1,0 +1,1574 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.21,
+    "words": [
+      {
+        "text": "Godavari",
+        "start": 0.0,
+        "end": 0.691,
+        "key": true
+      },
+      {
+        "text": "jillallo",
+        "start": 0.691,
+        "end": 1.21,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 1.21,
+    "end": 2.14,
+    "words": [
+      {
+        "text": "chala",
+        "start": 1.21,
+        "end": 1.565,
+        "key": false
+      },
+      {
+        "text": "intlo,",
+        "start": 1.565,
+        "end": 1.92,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 2.41,
+    "end": 3.24,
+    "words": [
+      {
+        "text": "oka",
+        "start": 2.41,
+        "end": 2.647,
+        "key": false
+      },
+      {
+        "text": "British",
+        "start": 2.647,
+        "end": 2.884,
+        "key": true
+      },
+      {
+        "text": "engineer",
+        "start": 2.884,
+        "end": 3.24,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 3.24,
+    "end": 4.267,
+    "words": [
+      {
+        "text": "photo",
+        "start": 3.24,
+        "end": 3.81,
+        "key": false
+      },
+      {
+        "text": "pooja",
+        "start": 3.81,
+        "end": 4.039,
+        "key": false
+      },
+      {
+        "text": "room",
+        "start": 4.039,
+        "end": 4.153,
+        "key": false
+      },
+      {
+        "text": "lo",
+        "start": 4.153,
+        "end": 4.267,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 4.267,
+    "end": 4.83,
+    "words": [
+      {
+        "text": "untundi.",
+        "start": 4.267,
+        "end": 4.61,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 5.07,
+    "end": 5.93,
+    "words": [
+      {
+        "text": "Devudi",
+        "start": 5.07,
+        "end": 5.39,
+        "key": false
+      },
+      {
+        "text": "pakkane.",
+        "start": 5.39,
+        "end": 5.71,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 6.43,
+    "end": 7.06,
+    "words": [
+      {
+        "text": "Enduku?",
+        "start": 6.43,
+        "end": 6.84,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 7.4,
+    "end": 8.24,
+    "words": [
+      {
+        "text": "Oka",
+        "start": 7.4,
+        "end": 7.56,
+        "key": false
+      },
+      {
+        "text": "Britisher",
+        "start": 7.56,
+        "end": 7.9,
+        "key": true
+      },
+      {
+        "text": "ki",
+        "start": 7.9,
+        "end": 8.013,
+        "key": false
+      },
+      {
+        "text": "intha",
+        "start": 8.013,
+        "end": 8.24,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 8.24,
+    "end": 9.26,
+    "words": [
+      {
+        "text": "gauravam",
+        "start": 8.24,
+        "end": 8.62,
+        "key": false
+      },
+      {
+        "text": "enti?",
+        "start": 8.62,
+        "end": 9.04,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 10.2,
+    "end": 11.79,
+    "words": [
+      {
+        "text": "1833",
+        "start": 10.2,
+        "end": 10.965,
+        "key": true
+      },
+      {
+        "text": "lo",
+        "start": 10.965,
+        "end": 11.22,
+        "key": false
+      },
+      {
+        "text": "Andhra",
+        "start": 11.22,
+        "end": 11.6,
+        "key": true
+      },
+      {
+        "text": "coast",
+        "start": 11.6,
+        "end": 11.79,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 11.79,
+    "end": 12.96,
+    "words": [
+      {
+        "text": "lo",
+        "start": 11.79,
+        "end": 11.98,
+        "key": false
+      },
+      {
+        "text": "bhayankaramaina",
+        "start": 11.98,
+        "end": 12.96,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 12.96,
+    "end": 13.8,
+    "words": [
+      {
+        "text": "karuvu",
+        "start": 12.96,
+        "end": 13.27,
+        "key": true
+      },
+      {
+        "text": "vachindi.",
+        "start": 13.27,
+        "end": 13.58,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 14.14,
+    "end": 15.1,
+    "words": [
+      {
+        "text": "Dokkala",
+        "start": 14.14,
+        "end": 14.48,
+        "key": true
+      },
+      {
+        "text": "Karuvu.",
+        "start": 14.48,
+        "end": 14.88,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 15.59,
+    "end": 16.12,
+    "words": [
+      {
+        "text": "Lakshala",
+        "start": 15.59,
+        "end": 15.908,
+        "key": false
+      },
+      {
+        "text": "mandi",
+        "start": 15.908,
+        "end": 16.12,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 16.12,
+    "end": 17.46,
+    "words": [
+      {
+        "text": "aakalitho",
+        "start": 16.12,
+        "end": 16.74,
+        "key": false
+      },
+      {
+        "text": "chanipoyaru.",
+        "start": 16.74,
+        "end": 17.24,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 18.58,
+    "end": 19.63,
+    "words": [
+      {
+        "text": "Godavari",
+        "start": 18.58,
+        "end": 19.15,
+        "key": true
+      },
+      {
+        "text": "nindaga",
+        "start": 19.15,
+        "end": 19.63,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 19.63,
+    "end": 20.59,
+    "words": [
+      {
+        "text": "pravahisthundi",
+        "start": 19.63,
+        "end": 20.37,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 21.15,
+    "end": 22.08,
+    "words": [
+      {
+        "text": "kani",
+        "start": 21.15,
+        "end": 21.416,
+        "key": false
+      },
+      {
+        "text": "aa",
+        "start": 21.416,
+        "end": 21.549,
+        "key": false
+      },
+      {
+        "text": "neeru",
+        "start": 21.549,
+        "end": 21.814,
+        "key": false
+      },
+      {
+        "text": "antha",
+        "start": 21.814,
+        "end": 22.08,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 22.08,
+    "end": 22.74,
+    "words": [
+      {
+        "text": "samudram",
+        "start": 22.08,
+        "end": 22.476,
+        "key": true
+      },
+      {
+        "text": "loki",
+        "start": 22.476,
+        "end": 22.74,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 22.74,
+    "end": 23.47,
+    "words": [
+      {
+        "text": "vellipoyedi.",
+        "start": 22.74,
+        "end": 23.25,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 23.97,
+    "end": 24.9,
+    "words": [
+      {
+        "text": "Polalaki",
+        "start": 23.97,
+        "end": 24.443,
+        "key": false
+      },
+      {
+        "text": "okka",
+        "start": 24.443,
+        "end": 24.68,
+        "key": false
+      },
+      {
+        "text": "chukka",
+        "start": 24.68,
+        "end": 24.9,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 24.9,
+    "end": 25.68,
+    "words": [
+      {
+        "text": "kooda",
+        "start": 24.9,
+        "end": 25.12,
+        "key": false
+      },
+      {
+        "text": "raaledu.",
+        "start": 25.12,
+        "end": 25.46,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 26.55,
+    "end": 27.28,
+    "words": [
+      {
+        "text": "Appudu",
+        "start": 26.55,
+        "end": 26.815,
+        "key": false
+      },
+      {
+        "text": "vacharu",
+        "start": 26.815,
+        "end": 27.08,
+        "key": false
+      },
+      {
+        "text": "Sir",
+        "start": 27.08,
+        "end": 27.28,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 27.28,
+    "end": 28.3,
+    "words": [
+      {
+        "text": "Arthur",
+        "start": 27.28,
+        "end": 27.68,
+        "key": true
+      },
+      {
+        "text": "Cotton.",
+        "start": 27.68,
+        "end": 28.08,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 29.03,
+    "end": 29.623,
+    "words": [
+      {
+        "text": "Gurram",
+        "start": 29.03,
+        "end": 29.228,
+        "key": false
+      },
+      {
+        "text": "meeda",
+        "start": 29.228,
+        "end": 29.426,
+        "key": false
+      },
+      {
+        "text": "nadi",
+        "start": 29.426,
+        "end": 29.623,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 29.623,
+    "end": 30.35,
+    "words": [
+      {
+        "text": "ventane",
+        "start": 29.623,
+        "end": 29.92,
+        "key": false
+      },
+      {
+        "text": "tirigi,",
+        "start": 29.92,
+        "end": 30.35,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 30.35,
+    "end": 31.46,
+    "words": [
+      {
+        "text": "survey",
+        "start": 30.35,
+        "end": 30.706,
+        "key": true
+      },
+      {
+        "text": "chesaru.",
+        "start": 30.706,
+        "end": 31.24,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 31.87,
+    "end": 32.358,
+    "words": [
+      {
+        "text": "Kani",
+        "start": 31.87,
+        "end": 32.032,
+        "key": false
+      },
+      {
+        "text": "problem",
+        "start": 32.032,
+        "end": 32.195,
+        "key": false
+      },
+      {
+        "text": "enti",
+        "start": 32.195,
+        "end": 32.358,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 32.358,
+    "end": 33.68,
+    "words": [
+      {
+        "text": "ante,",
+        "start": 32.358,
+        "end": 32.52,
+        "key": false
+      },
+      {
+        "text": "nadi",
+        "start": 32.52,
+        "end": 32.828,
+        "key": false
+      },
+      {
+        "text": "adugu",
+        "start": 32.828,
+        "end": 33.29,
+        "key": false
+      },
+      {
+        "text": "antha",
+        "start": 33.29,
+        "end": 33.68,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 33.68,
+    "end": 34.63,
+    "words": [
+      {
+        "text": "isuka.",
+        "start": 33.68,
+        "end": 34.41,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 35.09,
+    "end": 35.916,
+    "words": [
+      {
+        "text": "Isuka",
+        "start": 35.09,
+        "end": 35.456,
+        "key": true
+      },
+      {
+        "text": "meeda",
+        "start": 35.456,
+        "end": 35.7,
+        "key": false
+      },
+      {
+        "text": "anicut",
+        "start": 35.7,
+        "end": 35.916,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 35.916,
+    "end": 36.76,
+    "words": [
+      {
+        "text": "ela",
+        "start": 35.916,
+        "end": 36.06,
+        "key": false
+      },
+      {
+        "text": "kadataru?",
+        "start": 36.06,
+        "end": 36.54,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 37.48,
+    "end": 38.41,
+    "words": [
+      {
+        "text": "Answer",
+        "start": 37.48,
+        "end": 37.86,
+        "key": false
+      },
+      {
+        "text": "Tamil",
+        "start": 37.86,
+        "end": 38.08,
+        "key": false
+      },
+      {
+        "text": "Nadu",
+        "start": 38.08,
+        "end": 38.3,
+        "key": false
+      },
+      {
+        "text": "lo",
+        "start": 38.3,
+        "end": 38.41,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 38.41,
+    "end": 39.04,
+    "words": [
+      {
+        "text": "dorikindi.",
+        "start": 38.41,
+        "end": 38.82,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 39.48,
+    "end": 40.65,
+    "words": [
+      {
+        "text": "Karikala",
+        "start": 39.48,
+        "end": 40.0,
+        "key": true
+      },
+      {
+        "text": "Chola",
+        "start": 40.0,
+        "end": 40.26,
+        "key": true
+      },
+      {
+        "text": "kattina",
+        "start": 40.26,
+        "end": 40.65,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 40.65,
+    "end": 41.55,
+    "words": [
+      {
+        "text": "2,000",
+        "start": 40.65,
+        "end": 41.19,
+        "key": true
+      },
+      {
+        "text": "years",
+        "start": 41.19,
+        "end": 41.37,
+        "key": false
+      },
+      {
+        "text": "old",
+        "start": 41.37,
+        "end": 41.55,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 41.55,
+    "end": 42.27,
+    "words": [
+      {
+        "text": "Kallanai.",
+        "start": 41.55,
+        "end": 42.05,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 42.77,
+    "end": 43.629,
+    "words": [
+      {
+        "text": "Isuka",
+        "start": 42.77,
+        "end": 43.056,
+        "key": true
+      },
+      {
+        "text": "meeda",
+        "start": 43.056,
+        "end": 43.247,
+        "key": false
+      },
+      {
+        "text": "kuda",
+        "start": 43.247,
+        "end": 43.438,
+        "key": false
+      },
+      {
+        "text": "adi",
+        "start": 43.438,
+        "end": 43.629,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 43.629,
+    "end": 45.02,
+    "words": [
+      {
+        "text": "inka",
+        "start": 43.629,
+        "end": 43.82,
+        "key": false
+      },
+      {
+        "text": "nilabadi",
+        "start": 43.82,
+        "end": 44.473,
+        "key": false
+      },
+      {
+        "text": "undi.",
+        "start": 44.473,
+        "end": 44.8,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 45.8,
+    "end": 46.88,
+    "words": [
+      {
+        "text": "Ade",
+        "start": 45.8,
+        "end": 46.08,
+        "key": false
+      },
+      {
+        "text": "technique",
+        "start": 46.08,
+        "end": 46.515,
+        "key": false
+      },
+      {
+        "text": "tho,",
+        "start": 46.515,
+        "end": 46.66,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 46.95,
+    "end": 48.244,
+    "words": [
+      {
+        "text": "1847",
+        "start": 46.95,
+        "end": 47.528,
+        "key": true
+      },
+      {
+        "text": "lo",
+        "start": 47.528,
+        "end": 47.72,
+        "key": false
+      },
+      {
+        "text": "Dowleswaram",
+        "start": 47.72,
+        "end": 48.244,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 48.244,
+    "end": 49.067,
+    "words": [
+      {
+        "text": "daggara",
+        "start": 48.244,
+        "end": 48.638,
+        "key": false
+      },
+      {
+        "text": "pani",
+        "start": 48.638,
+        "end": 48.9,
+        "key": false
+      },
+      {
+        "text": "start",
+        "start": 48.9,
+        "end": 49.067,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 49.067,
+    "end": 49.79,
+    "words": [
+      {
+        "text": "chesaru.",
+        "start": 49.067,
+        "end": 49.57,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 50.35,
+    "end": 50.944,
+    "words": [
+      {
+        "text": "Velalla",
+        "start": 50.35,
+        "end": 50.706,
+        "key": false
+      },
+      {
+        "text": "mandi",
+        "start": 50.706,
+        "end": 50.944,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 50.944,
+    "end": 51.98,
+    "words": [
+      {
+        "text": "kooleelu,",
+        "start": 50.944,
+        "end": 51.3,
+        "key": false
+      },
+      {
+        "text": "raallu,",
+        "start": 51.3,
+        "end": 51.98,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 51.98,
+    "end": 52.79,
+    "words": [
+      {
+        "text": "sunnam.",
+        "start": 51.98,
+        "end": 52.57,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 53.49,
+    "end": 54.151,
+    "words": [
+      {
+        "text": "Chala",
+        "start": 53.49,
+        "end": 53.679,
+        "key": false
+      },
+      {
+        "text": "mandi",
+        "start": 53.679,
+        "end": 53.868,
+        "key": false
+      },
+      {
+        "text": "officers",
+        "start": 53.868,
+        "end": 54.151,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 54.151,
+    "end": 55.06,
+    "words": [
+      {
+        "text": "\"idi",
+        "start": 54.151,
+        "end": 54.34,
+        "key": false
+      },
+      {
+        "text": "dabbu",
+        "start": 54.34,
+        "end": 54.74,
+        "key": false
+      },
+      {
+        "text": "waste\"",
+        "start": 54.74,
+        "end": 55.06,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 55.06,
+    "end": 55.76,
+    "words": [
+      {
+        "text": "annaru.",
+        "start": 55.06,
+        "end": 55.54,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 56.11,
+    "end": 57.12,
+    "words": [
+      {
+        "text": "Kani",
+        "start": 56.11,
+        "end": 56.3,
+        "key": false
+      },
+      {
+        "text": "Cotton",
+        "start": 56.3,
+        "end": 56.5,
+        "key": true
+      },
+      {
+        "text": "aagaledu.",
+        "start": 56.5,
+        "end": 56.9,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 57.83,
+    "end": 59.58,
+    "words": [
+      {
+        "text": "1852",
+        "start": 57.83,
+        "end": 58.22,
+        "key": true
+      },
+      {
+        "text": "ki",
+        "start": 58.22,
+        "end": 58.35,
+        "key": false
+      },
+      {
+        "text": "anicut",
+        "start": 58.35,
+        "end": 58.95,
+        "key": true
+      },
+      {
+        "text": "ready.",
+        "start": 58.95,
+        "end": 59.36,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 60.25,
+    "end": 61.633,
+    "words": [
+      {
+        "text": "Godavari",
+        "start": 60.25,
+        "end": 60.883,
+        "key": true
+      },
+      {
+        "text": "neeru",
+        "start": 60.883,
+        "end": 61.2,
+        "key": false
+      },
+      {
+        "text": "canals",
+        "start": 61.2,
+        "end": 61.633,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 61.633,
+    "end": 62.317,
+    "words": [
+      {
+        "text": "lo,",
+        "start": 61.633,
+        "end": 61.85,
+        "key": false
+      },
+      {
+        "text": "polalloki",
+        "start": 61.85,
+        "end": 62.317,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 62.317,
+    "end": 63.12,
+    "words": [
+      {
+        "text": "parugettindi.",
+        "start": 62.317,
+        "end": 62.9,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 63.71,
+    "end": 64.438,
+    "words": [
+      {
+        "text": "Endipoyina",
+        "start": 63.71,
+        "end": 64.195,
+        "key": false
+      },
+      {
+        "text": "bhoomi",
+        "start": 64.195,
+        "end": 64.438,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 64.438,
+    "end": 65.356,
+    "words": [
+      {
+        "text": "antha",
+        "start": 64.438,
+        "end": 64.68,
+        "key": false
+      },
+      {
+        "text": "pachani",
+        "start": 64.68,
+        "end": 65.1,
+        "key": true
+      },
+      {
+        "text": "vari",
+        "start": 65.1,
+        "end": 65.356,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 65.356,
+    "end": 66.47,
+    "words": [
+      {
+        "text": "polaluga",
+        "start": 65.356,
+        "end": 65.867,
+        "key": false
+      },
+      {
+        "text": "maarindi.",
+        "start": 65.867,
+        "end": 66.25,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 66.9,
+    "end": 68.18,
+    "words": [
+      {
+        "text": "Ippudu",
+        "start": 66.9,
+        "end": 67.35,
+        "key": false
+      },
+      {
+        "text": "daadapu",
+        "start": 67.35,
+        "end": 67.8,
+        "key": false
+      },
+      {
+        "text": "10",
+        "start": 67.8,
+        "end": 68.053,
+        "key": true
+      },
+      {
+        "text": "lakh",
+        "start": 68.053,
+        "end": 68.18,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 68.18,
+    "end": 69.12,
+    "words": [
+      {
+        "text": "ekaralu",
+        "start": 68.18,
+        "end": 68.65,
+        "key": true
+      },
+      {
+        "text": "ee",
+        "start": 68.65,
+        "end": 68.768,
+        "key": false
+      },
+      {
+        "text": "neetitho",
+        "start": 68.768,
+        "end": 69.12,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 69.12,
+    "end": 69.9,
+    "words": [
+      {
+        "text": "pandutunnayi.",
+        "start": 69.12,
+        "end": 69.68,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 70.61,
+    "end": 71.897,
+    "words": [
+      {
+        "text": "Anduke",
+        "start": 70.61,
+        "end": 70.97,
+        "key": false
+      },
+      {
+        "text": "Godavari",
+        "start": 70.97,
+        "end": 71.45,
+        "key": true
+      },
+      {
+        "text": "delta",
+        "start": 71.45,
+        "end": 71.897,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 71.897,
+    "end": 72.72,
+    "words": [
+      {
+        "text": "ni",
+        "start": 71.897,
+        "end": 72.12,
+        "key": false
+      },
+      {
+        "text": "\"Rice",
+        "start": 72.12,
+        "end": 72.42,
+        "key": true
+      },
+      {
+        "text": "Bowl",
+        "start": 72.42,
+        "end": 72.57,
+        "key": true
+      },
+      {
+        "text": "of",
+        "start": 72.57,
+        "end": 72.72,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 72.72,
+    "end": 73.95,
+    "words": [
+      {
+        "text": "Andhra",
+        "start": 72.72,
+        "end": 73.009,
+        "key": true
+      },
+      {
+        "text": "Pradesh\"",
+        "start": 73.009,
+        "end": 73.297,
+        "key": true
+      },
+      {
+        "text": "antaru.",
+        "start": 73.297,
+        "end": 73.73,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 74.76,
+    "end": 75.471,
+    "words": [
+      {
+        "text": "Dowleswaram",
+        "start": 74.76,
+        "end": 75.234,
+        "key": true
+      },
+      {
+        "text": "Cotton",
+        "start": 75.234,
+        "end": 75.471,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 75.471,
+    "end": 75.827,
+    "words": [
+      {
+        "text": "Museum",
+        "start": 75.471,
+        "end": 75.709,
+        "key": true
+      },
+      {
+        "text": "lo,",
+        "start": 75.709,
+        "end": 75.827,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 75.827,
+    "end": 76.85,
+    "words": [
+      {
+        "text": "aayana",
+        "start": 75.827,
+        "end": 76.064,
+        "key": false
+      },
+      {
+        "text": "vaadina",
+        "start": 76.064,
+        "end": 76.42,
+        "key": false
+      },
+      {
+        "text": "tools,",
+        "start": 76.42,
+        "end": 76.85,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 76.85,
+    "end": 78.36,
+    "words": [
+      {
+        "text": "anicut",
+        "start": 76.85,
+        "end": 77.42,
+        "key": true
+      },
+      {
+        "text": "model",
+        "start": 77.42,
+        "end": 77.733,
+        "key": false
+      },
+      {
+        "text": "ippatiki",
+        "start": 77.733,
+        "end": 78.36,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 78.36,
+    "end": 79.15,
+    "words": [
+      {
+        "text": "chudochu.",
+        "start": 78.36,
+        "end": 78.93,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 79.87,
+    "end": 80.509,
+    "words": [
+      {
+        "text": "Raithulu",
+        "start": 79.87,
+        "end": 80.253,
+        "key": false
+      },
+      {
+        "text": "aayanni",
+        "start": 80.253,
+        "end": 80.509,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 80.509,
+    "end": 81.49,
+    "words": [
+      {
+        "text": "ippatiki",
+        "start": 80.509,
+        "end": 81.02,
+        "key": false
+      },
+      {
+        "text": "\"Cotton",
+        "start": 81.02,
+        "end": 81.28,
+        "key": true
+      },
+      {
+        "text": "Dora\"",
+        "start": 81.28,
+        "end": 81.49,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 81.49,
+    "end": 82.41,
+    "words": [
+      {
+        "text": "ani",
+        "start": 81.49,
+        "end": 81.7,
+        "key": false
+      },
+      {
+        "text": "pilustharu.",
+        "start": 81.7,
+        "end": 82.19,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 83.06,
+    "end": 83.96,
+    "words": [
+      {
+        "text": "Next",
+        "start": 83.06,
+        "end": 83.2,
+        "key": false
+      },
+      {
+        "text": "time",
+        "start": 83.2,
+        "end": 83.48,
+        "key": false
+      },
+      {
+        "text": "meeru",
+        "start": 83.48,
+        "end": 83.76,
+        "key": false
+      },
+      {
+        "text": "annam",
+        "start": 83.76,
+        "end": 83.96,
+        "key": true
+      }
+    ]
+  },
+  {
+    "start": 83.96,
+    "end": 84.46,
+    "words": [
+      {
+        "text": "tinetappudu",
+        "start": 83.96,
+        "end": 84.46,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 84.46,
+    "end": 85.31,
+    "words": [
+      {
+        "text": "gurthupettukondi",
+        "start": 84.46,
+        "end": 85.09,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 85.88,
+    "end": 86.45,
+    "words": [
+      {
+        "text": "aa",
+        "start": 85.88,
+        "end": 85.975,
+        "key": false
+      },
+      {
+        "text": "annam",
+        "start": 85.975,
+        "end": 86.165,
+        "key": true
+      },
+      {
+        "text": "lo",
+        "start": 86.165,
+        "end": 86.26,
+        "key": false
+      },
+      {
+        "text": "konchem",
+        "start": 86.26,
+        "end": 86.45,
+        "key": false
+      }
+    ]
+  },
+  {
+    "start": 86.45,
+    "end": 87.92,
+    "words": [
+      {
+        "text": "Cotton",
+        "start": 86.45,
+        "end": 86.78,
+        "key": true
+      },
+      {
+        "text": "kastam",
+        "start": 86.78,
+        "end": 87.1,
+        "key": true
+      },
+      {
+        "text": "kuda",
+        "start": 87.1,
+        "end": 87.42,
+        "key": false
+      },
+      {
+        "text": "undi.",
+        "start": 87.42,
+        "end": 87.83,
+        "key": false
+      }
+    ]
+  }
+]

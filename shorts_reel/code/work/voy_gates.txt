@@ -1,0 +1,3 @@
+warn   EDGE vacuum1           x  8  f318-332  kid face cut by the frame edge
+
+GATES: PASS  hard=0  waived=0  warnings=8

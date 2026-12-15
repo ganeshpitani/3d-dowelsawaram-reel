@@ -1,0 +1,2 @@
+d178ca6d520eecaa022670bd611cc5601c757f8097d5514708f35974e64bcbaa *script.txt
+b8bc9528464ed55aa35d289f00879b1cbc6ada02a7d94d6c79c2d9bb3659e249 *Generated Audio December 13, 2026 - 4_04PM.wav
